@@ -8,7 +8,7 @@
 [Link](https://github.com/joule7/CursoWebGen37/blob/master/TemarioWebGen37.pdf)
 ## Instructores
 * Julio Martínez (Titular) juliocesar.proteco@gmail.com
-* Alicia Carballido		
+* Alicia Carballido alicepeachmelocoton2@gmail.com	
 * Cecilia Silva	cecilia.proteco@gmail.com	
 * Daniel Martínez		
 * Erick López
