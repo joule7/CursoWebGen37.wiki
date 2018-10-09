@@ -12,7 +12,7 @@
 * Cecilia Silva	cecilia.proteco@gmail.com	
 * Daniel Martínez		
 * Erick López
-* Erick Iván		
+* Erick Iván erick777wild@comunidad.unam.mx		
 * Jorge Chávez
 
 ## Evaluación y consideraciones importantes
