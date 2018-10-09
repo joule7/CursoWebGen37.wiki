@@ -13,7 +13,7 @@
 * Daniel Martínez		
 * Erick López
 * Erick Iván erick777wild@comunidad.unam.mx		
-* Jorge Chávez
+* Jorge Chávez :sunglasses: jorgechavez.proteco@gmail.com 
 
 ## Evaluación y consideraciones importantes
 [Introducción](https://github.com/joule7/CursoWebGen37/blob/master/DatosCurso.pdf)
