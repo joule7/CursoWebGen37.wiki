@@ -29,4 +29,8 @@
 
 ## Activación Balsamic 
 `License Name: leexij@gmail.com 
-License Key: eNrzzU/OLi0odswsqslJTa3IzHJIz03MzNFLzs+tMTQyNrcwsTQyAIEa5xpDAIFxDy8k` 
+License Key: eNrzzU/OLi0odswsqslJTa3IzHJIz03MzNFLzs+tMTQyNrcwsTQyAIEa5xpDAIFxDy8k`
+
+## Ejemplo Clase 02 Posicionamiento
+[Código ](https://github.com/joule7/CursoWebGen37/tree/master/Clases/Clase02-2)
+
