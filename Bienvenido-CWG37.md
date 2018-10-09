@@ -9,7 +9,7 @@
 ## Instructores
 * Julio Martínez (Titular) juliocesar.proteco@gmail.com
 * Alicia Carballido		
-* Cecilia Silva		
+* Cecilia Silva	cecilia.proteco@gmail.com	
 * Daniel Martínez		
 * Erick López		
 * Jorge Chávez
