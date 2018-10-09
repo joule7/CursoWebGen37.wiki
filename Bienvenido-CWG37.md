@@ -26,3 +26,7 @@
 
 ## Tareas Clase 01
 [Enunciados](https://github.com/joule7/CursoWebGen37/blob/master/TClase01.pdf)
+
+## Activación Balsamic 
+`License Name: leexij@gmail.com 
+License Key: eNrzzU/OLi0odswsqslJTa3IzHJIz03MzNFLzs+tMTQyNrcwsTQyAIEa5xpDAIFxDy8k` 
