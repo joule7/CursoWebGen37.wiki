@@ -19,13 +19,13 @@
 [Introducción](https://github.com/joule7/CursoWebGen37/blob/master/DatosCurso.pdf)
 
 ## Diapositivas Clase 01
-[Clase 01](https://github.com/joule7/CursoWebGen37/blob/master/DClase01.pdf)
+[Clase 01](https://github.com/joule7/CursoWebGen37/blob/master/Clases/Clase01/DClase01.pdf)
 
 ## Ejemplo Clase 01
-[Código](https://github.com/joule7/CursoWebGen37/tree/master/Clase01)
+[Código](https://github.com/joule7/CursoWebGen37/tree/master/Clases/Clase01)
 
 ## Tareas Clase 01
-[Enunciados](https://github.com/joule7/CursoWebGen37/blob/master/TClase01.pdf)
+[Enunciados](https://github.com/joule7/CursoWebGen37/blob/master/Tareas/TClase01.pdf)
 
 ## Activación Balsamic 
 `License Name: leexij@gmail.com 
