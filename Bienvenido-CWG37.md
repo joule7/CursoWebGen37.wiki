@@ -11,7 +11,8 @@
 * Alicia Carballido		
 * Cecilia Silva	cecilia.proteco@gmail.com	
 * Daniel Martínez		
-* Erick López		
+* Erick López
+* Erick Iván		
 * Jorge Chávez
 
 ## Evaluación y consideraciones importantes
