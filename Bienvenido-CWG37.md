@@ -35,7 +35,7 @@ License Key: eNrzzU/OLi0odswsqslJTa3IzHJIz03MzNFLzs+tMTQyNrcwsTQyAIEa5xpDAIFxDy8
 [Código ](https://github.com/joule7/CursoWebGen37/tree/master/Clases/Clase02-2)
 
 ## Ejercicio Clase 04 Responsive Web Design
-[Ejercicio](https://github.com/joule7/CursoWebGen37/blob/master/Clases/Clase04/SitiosWeb%20Responsivos%26No%20responsivos.pdf)
+[Ejercicio](https://drive.google.com/file/d/1I-LlC40_7Qi9Q1GJjKJ4zcXb5dhK4MPS/view?usp=sharing)
 
 ## Media Queries
 [Repo](https://github.com/joule7/MountainHotel)
