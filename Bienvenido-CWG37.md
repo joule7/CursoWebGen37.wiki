@@ -38,7 +38,7 @@ License Key: eNrzzU/OLi0odswsqslJTa3IzHJIz03MzNFLzs+tMTQyNrcwsTQyAIEa5xpDAIFxDy8
 [Ejercicio](https://github.com/joule7/CursoWebGen37/blob/master/Clases/Clase04/SitiosWeb%20Responsivos%26No%20responsivos.pdf)
 
 ## Media Queries
-[repo](https://github.com/joule7/MountainHotel)
+[Repo](https://github.com/joule7/MountainHotel)
 
 
 
