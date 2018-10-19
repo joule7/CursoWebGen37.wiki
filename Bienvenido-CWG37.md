@@ -19,7 +19,7 @@
 [Introducción](https://github.com/joule7/CursoWebGen37/blob/master/DatosCurso.pdf)
 
 ## Clases
-[Clases](https://github.com/joule7/CursoWebGen37/tree/master/Clases)
+[Enlace](https://github.com/joule7/CursoWebGen37/tree/master/Clases)
 
 ## Tareas
 [Enunciados](https://github.com/joule7/CursoWebGen37/tree/master/Tareas)
