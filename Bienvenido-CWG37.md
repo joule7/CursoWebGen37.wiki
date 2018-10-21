@@ -43,5 +43,6 @@ License Key: eNrzzU/OLi0odswsqslJTa3IzHJIz03MzNFLzs+tMTQyNrcwsTQyAIEa5xpDAIFxDy8
 ## Proyecto 2
 [Especificaciones](https://github.com/joule7/CursoWebGen37/blob/master/Proyectos/Proyecto2.md)
 
-
+## Proyecto 3
+[Especificaciones](http://kubos777.pythonanywhere.com/static/calenda/src/ProyectoSegundaSemana.pdf)
 
