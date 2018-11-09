@@ -1,5 +1,5 @@
 # ¡Bienvenido - Curso WEB Gen-37!
-## :loudspeaker: Calificación de proyectos 1 y 2 jueves 8 de noviembre - 16:00 :bangbang:
+## :loudspeaker: Calificación de proyectos 1 y 2 martes 13 de noviembre - 16:00 :broken_heart: :bangbang:
 ## Datos del curso 
 * Horario: Lunes a Viernes 13:30 - 16:00
 * Fechas: del Lunes 8 de agosto al viernes 19 de agosto
