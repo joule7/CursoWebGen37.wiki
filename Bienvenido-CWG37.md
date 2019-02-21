@@ -2,7 +2,7 @@
 ## :loudspeaker: Calificación de proyectos 1 y 2 martes 13 de noviembre - 16:00 :broken_heart: :bangbang:
 ## Datos del curso 
 * Horario: Lunes a Viernes 13:30 - 16:00
-* Fechas: del Lunes 8 de agosto al viernes 19 de agosto
+* Fechas: 
 * Duración: 25hrs
 ## Temario 
 [Link](https://github.com/joule7/CursoWebGen37/blob/master/TemarioWebGen37.pdf)
